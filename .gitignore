@@ -47,7 +47,8 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
-# Older draft demo videos (keep latest AttendRA_Demo_v5.mp4 & AttendRA.apk)
+# Older draft demo videos (keep latest AttendRA_Demo.mp4 & AttendRA.apk)
 AttendRA_User_Guide_Demo.mp4
 AttendRA_Demo_Upgraded.mp4
 AttendRA_Demo_Final.mp4
+AttendRA_Demo_v5.mp4
